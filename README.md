@@ -1,3 +1,3 @@
 # final-project-code-juanbarragancu
-Code base for final project:
+Project Overview:
 https://github.com/cu-ecen-aeld/final-project-juanbarragancu
