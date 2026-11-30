@@ -1,7 +1,7 @@
 /**
- * @file final_project.c
- * @brief Functions and data related to the application logger
- * using a BME280 sensor
+ * @file logapp.c
+ * @brief Functions and data related to the 
+ * application command line interface
  *
  * @author Juan Barragan
  * @date 2026-11-15

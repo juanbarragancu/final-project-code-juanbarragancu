@@ -1,3 +1,12 @@
+/**
+ * @file server.c
+ * @brief Functions and data related to the 
+ * daemon 
+ *
+ * @author Juan Barragan
+ * @date 2026-11-15
+ * 
+ */
 #include "final_project.h"
 
 bool graceful_exit = false; /* Flag set by signal handler */

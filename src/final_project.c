@@ -1,3 +1,13 @@
+/**
+ * @file final_project.c
+ * @brief Functions and data related to the application logger
+ * using a BME280 sensor
+ *
+ * @author Juan Barragan
+ * @date 2026-11-15
+ * 
+ */
+
 #include "final_project.h"
 
 timer_t timer;
